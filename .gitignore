@@ -1,0 +1,23 @@
+# Dependencies
+**/node_modules/
+
+# Next.js and other build output
+**/.next/
+**/output/
+**/coverage/
+**/playwright-report/
+**/test-results/
+**/.playwright-cli/
+**/tsconfig.tsbuildinfo
+
+# Local environment and logs
+**/.env
+**/.env.*.local
+**/*.log
+
+# Local deployment metadata
+.vercel/
+
+# OS metadata
+Thumbs.db
+.DS_Store
