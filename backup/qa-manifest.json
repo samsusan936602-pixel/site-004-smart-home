@@ -1,0 +1,182 @@
+[
+  {
+    "path": "nextjs/.playwright-cli/console-2026-07-27T06-50-19-571Z.log",
+    "bytes": 31068,
+    "sha256": "89b2a7167a72422311c4211bd20027a1cf10b3a3fb34c0357a4ab7509407a0de"
+  },
+  {
+    "path": "nextjs/.playwright-cli/element-2026-07-27T05-03-48-067Z.png",
+    "bytes": 4984,
+    "sha256": "c39d8e68a4a6ec7141ec72456418b730c541e235caba6c7fcc5c1014470ff748"
+  },
+  {
+    "path": "nextjs/.playwright-cli/element-2026-07-27T05-03-53-164Z.png",
+    "bytes": 12561,
+    "sha256": "02887713c59e63cc059259db65e4dc4e954de07b74c117bb51c4bc22132089e1"
+  },
+  {
+    "path": "nextjs/.playwright-cli/element-2026-07-27T05-04-56-794Z.png",
+    "bytes": 20823,
+    "sha256": "79d8936bbd6081dfc1e7644cfbf9eb2267e5bce6c997d6ec795706b30a2c78e5"
+  },
+  {
+    "path": "nextjs/.playwright-cli/element-2026-07-27T05-13-46-777Z.png",
+    "bytes": 13058,
+    "sha256": "aa76d6580aa54222b4da1dd8c44e58799d5c34211fc553336d59bb14622d24a6"
+  },
+  {
+    "path": "nextjs/.playwright-cli/page-2026-07-27T04-37-14-676Z.yml",
+    "bytes": 12892,
+    "sha256": "e6beb12107f384b709814704ba3dc30493f89e7ef1b1ed3b9345855e001cfad7"
+  },
+  {
+    "path": "nextjs/.playwright-cli/page-2026-07-27T04-37-36-298Z.png",
+    "bytes": 1092552,
+    "sha256": "5a3a12aa90ce5d9127c8b95820a575e7a401d51381c38144f943bed3db26a015"
+  },
+  {
+    "path": "nextjs/.playwright-cli/page-2026-07-27T05-02-15-044Z.yml",
+    "bytes": 13162,
+    "sha256": "d063eaa3e82a6933838cd61c6188d7309f0b5d7673409e3c5f92873f596a928d"
+  },
+  {
+    "path": "nextjs/.playwright-cli/page-2026-07-27T05-02-45-869Z.png",
+    "bytes": 584692,
+    "sha256": "78b5f8e54305e311785a6167be3d448423046715c20a8e7cc5612a226146f64d"
+  },
+  {
+    "path": "nextjs/.playwright-cli/page-2026-07-27T05-03-02-633Z.yml",
+    "bytes": 13162,
+    "sha256": "d063eaa3e82a6933838cd61c6188d7309f0b5d7673409e3c5f92873f596a928d"
+  },
+  {
+    "path": "nextjs/.playwright-cli/page-2026-07-27T05-03-13-380Z.png",
+    "bytes": 599890,
+    "sha256": "632efa5014e6b17668ab79909c4240a2feb7079d5498e83b243bb3ca7457b6a0"
+  },
+  {
+    "path": "nextjs/.playwright-cli/page-2026-07-27T05-04-14-753Z.yml",
+    "bytes": 13162,
+    "sha256": "d063eaa3e82a6933838cd61c6188d7309f0b5d7673409e3c5f92873f596a928d"
+  },
+  {
+    "path": "nextjs/.playwright-cli/page-2026-07-27T05-04-42-866Z.yml",
+    "bytes": 12534,
+    "sha256": "820673bab7887e5593942d442614a1961efe16a9a91812bdd7059f45013424ae"
+  },
+  {
+    "path": "nextjs/.playwright-cli/page-2026-07-27T05-04-52-866Z.png",
+    "bytes": 309378,
+    "sha256": "bb3e940d987cb36a11f9a33cd11ad1bede4a4804b85f617d2d840460b3be17d4"
+  },
+  {
+    "path": "nextjs/.playwright-cli/page-2026-07-27T05-07-45-889Z.yml",
+    "bytes": 9868,
+    "sha256": "500ff7772377060556afa2f70b7b38346152cbad3f84b0ddaafbd1e72bc31dc1"
+  },
+  {
+    "path": "nextjs/.playwright-cli/page-2026-07-27T05-07-58-351Z.png",
+    "bytes": 585069,
+    "sha256": "f752d7d35bca5a12391d7a3355000cf2a4835cbbd11e64f26348dc821be6fc7e"
+  },
+  {
+    "path": "nextjs/.playwright-cli/page-2026-07-27T05-08-14-107Z.yml",
+    "bytes": 9222,
+    "sha256": "9701cf35d025cc98c4981b35e60f33a20750dc76e6595fc0468fbf78259d9827"
+  },
+  {
+    "path": "nextjs/.playwright-cli/page-2026-07-27T05-08-24-501Z.png",
+    "bytes": 288620,
+    "sha256": "294d86bc401b36deb8f25960b172f598ec7b9fdce9f1a1aa827db2a8fef40bce"
+  },
+  {
+    "path": "nextjs/.playwright-cli/page-2026-07-27T05-09-30-677Z.yml",
+    "bytes": 13601,
+    "sha256": "f9ab1d2acb909a3565b43d7917c4072a088f7e95139d937f563002804d5cb2a0"
+  },
+  {
+    "path": "nextjs/.playwright-cli/page-2026-07-27T05-09-37-931Z.png",
+    "bytes": 600204,
+    "sha256": "da092af9a3c561cd2782f9cbf9e19fdaba86c29db29c1e419cc793d6d39e6aff"
+  },
+  {
+    "path": "nextjs/.playwright-cli/page-2026-07-27T05-09-41-488Z.yml",
+    "bytes": 12955,
+    "sha256": "2a0276b00f7f365d7cc237536918d8d6956bc735e0fb369ce29251c1be345575"
+  },
+  {
+    "path": "nextjs/.playwright-cli/page-2026-07-27T05-09-48-321Z.png",
+    "bytes": 299979,
+    "sha256": "978edef4c0888197b04a74695d57433c71f1cc315edd16d40fe8c474f77dce64"
+  },
+  {
+    "path": "nextjs/.playwright-cli/page-2026-07-27T05-12-19-299Z.yml",
+    "bytes": 9891,
+    "sha256": "38d093172037dd5df4c046b3741a47a9cb06e64471f8be3f5bd4be1650e08a92"
+  },
+  {
+    "path": "nextjs/.playwright-cli/page-2026-07-27T05-12-24-238Z.yml",
+    "bytes": 9891,
+    "sha256": "46abde393af9c593027f317f395c9f896b12fd5f5e3af81e17a6e6b279c60b05"
+  },
+  {
+    "path": "nextjs/.playwright-cli/page-2026-07-27T05-12-30-702Z.png",
+    "bytes": 600501,
+    "sha256": "8d49ef40fa5a14c1ba3fc811a66e1ad47c92359d4abcb69147a85b119acd36ff"
+  },
+  {
+    "path": "nextjs/.playwright-cli/page-2026-07-27T05-12-34-236Z.yml",
+    "bytes": 9245,
+    "sha256": "a4692a325960cc409db617104f3657fcecbe3f450f6ca6b49f7ee87e8b5dd38a"
+  },
+  {
+    "path": "nextjs/.playwright-cli/page-2026-07-27T05-12-39-819Z.yml",
+    "bytes": 9245,
+    "sha256": "809ca502bcbc048fd34f6a4a3bc55c3b635248dcaaf7ba9eb5c70297ddc06e3a"
+  },
+  {
+    "path": "nextjs/.playwright-cli/page-2026-07-27T05-12-45-991Z.png",
+    "bytes": 300214,
+    "sha256": "dbe6afcd85d4e047620b1ef12a14e57b6335be4f62b25da7f55c68a30f3b39bd"
+  },
+  {
+    "path": "nextjs/.playwright-cli/page-2026-07-27T05-40-54-436Z.yml",
+    "bytes": 13100,
+    "sha256": "ac19f823c7e9476ae999ce6071d17959543ca5b33a898b6a8f3de29ceb6d0a30"
+  },
+  {
+    "path": "nextjs/.playwright-cli/page-2026-07-27T05-41-01-110Z.yml",
+    "bytes": 9828,
+    "sha256": "6b8533b43cd8a41c333ed8304c676926af6e1c579405027904777cea77aec370"
+  },
+  {
+    "path": "nextjs/.playwright-cli/page-2026-07-27T05-41-12-062Z.png",
+    "bytes": 594177,
+    "sha256": "4a58dee4dc9d016324d36a1e0c2b904a8d211418d93f7113e980375fe616f17b"
+  },
+  {
+    "path": "nextjs/.playwright-cli/page-2026-07-27T06-51-01-157Z.yml",
+    "bytes": 9638,
+    "sha256": "efdd54b0a767e266e54c2dc56c8373ddbe431482b289cc085766399c709183f4"
+  },
+  {
+    "path": "nextjs/.playwright-cli/page-2026-07-27T06-51-37-080Z.yml",
+    "bytes": 9638,
+    "sha256": "8b60dac9632a3b758aa584bc44bd04172b4bfa9aec046292c8e9a20191e7ec24"
+  },
+  {
+    "path": "nextjs/.playwright-cli/page-2026-07-27T06-53-25-051Z.yml",
+    "bytes": 14534,
+    "sha256": "bfc6d5b7b080bb8825e56786c40e890b248c555c8150e67258ac043a6e2fec91"
+  },
+  {
+    "path": "nextjs/output/playwright/server-error.log",
+    "bytes": 291,
+    "sha256": "4bfa9ed4e16c5816bbe2d03a6899fbfc08758d6513ee187d5900a4a08686b2c1"
+  },
+  {
+    "path": "nextjs/output/playwright/server.log",
+    "bytes": 7064,
+    "sha256": "4bfa3eb25bc2478ba595058d5059b8c37fb3431c79638c20dad967a292411d92"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "project": "site-004-smart-home",
+  "backupDate": "2026-10-12",
+  "repository": "https://github.com/samsusan936602-pixel/site-004-smart-home",
+  "branch": "main",
+  "sourceBeforeBackup": "8e27db8b721199bd8613d954941c78acba6626fb",
+  "sourceFiles": 110,
+  "qaFiles": 36,
+  "qaArchiveSha256": "8c0c3671075487dca6c0f50cbd43893c4667f9559add2b5b26dcc49d79ebb7f7",
+  "omittedRebuildable": [
+    "nextjs/node_modules",
+    "nextjs/.next",
+    "nextjs/tsconfig.tsbuildinfo"
+  ],
+  "projectCredentialsFound": [],
+  "deploymentStatus": "No project-specific deployment config, server address or SSH key found. Existing handover and factory ledger indicate deployment not configured.",
+  "restore": [
+    "git clone https://github.com/samsusan936602-pixel/site-004-smart-home.git",
+    "cd site-004-smart-home/nextjs",
+    "npm ci",
+    "npm run verify"
+  ],
+  "serverEditing": "Requires confirmed host, SSH user, key path, server project directory and restart command. Synchronize server edits back to GitHub to preserve them."
+}
